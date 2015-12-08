@@ -1,5 +1,3 @@
-Welcome to the DEVMaid wiki!
-
 ### 1) Encountering the "Algorithm negotiation fail" error  - When you run the build/tests if you see something like these: 
 <pre>
 [info] RemoteFileTest:
